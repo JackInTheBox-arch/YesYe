@@ -1,0 +1,7 @@
+{
+  "name": "Chiến dịch Kessler - AR Space Cleanup",
+  "description": "Nhiệm vụ dọn sạch rác thải quỹ đạo bằng công nghệ AR nhận diện bàn tay. Hãy gắp rác và đưa vào lò đốt Plasma!",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
